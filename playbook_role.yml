@@ -2,4 +2,4 @@
   hosts: localhost
   connection: local
   roles:
-    - create_file
+    - my_own_namespace.yandex_cloud_elk.create_file
