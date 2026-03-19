@@ -1,0 +1,5 @@
+- name: Test role with default parameters
+  hosts: localhost
+  connection: local
+  roles:
+    - create_file
