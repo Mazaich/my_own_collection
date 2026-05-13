@@ -1,0 +1,9 @@
+#SPDX-License-Identifier: MIT-0
+---
+# tasks file for roles/create_file
+---
+- name: Create file using my_own_module
+  my_own_namespace.yandex_cloud_elk.my_own_module:
+    path: "{{ create_file_path }}"
+    content: "{{ create_file_content }}"
+    force: "{{ create_file_force }}"

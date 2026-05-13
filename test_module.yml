@@ -1,0 +1,9 @@
+- name: Test my_own_module
+  hosts: localhost
+  connection: local
+  tasks:
+    - name: Create a file with content
+      my_own_module:
+        path: /tmp/ansible_test.txt
+        content: "Привет от  Ansible модуля!"
+        force: true
